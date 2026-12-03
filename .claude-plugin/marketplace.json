@@ -128,7 +128,7 @@
       "description": "Lightweight hook system that injects workflow rules, restores session context, and auto-loads recent docs on every prompt \u2014 hands-free.",
       "author": {
         "name": "jaytoone",
-        "url": "https://github.com/jaytoone"
+        "url": "https://github.com/pluto2060"
       },
       "license": "MIT",
       "keywords": [
@@ -139,7 +139,7 @@
         "git-smart",
         "productivity"
       ],
-      "homepage": "https://github.com/jaytoone/claude-hooks",
+      "homepage": "https://github.com/pluto2060/claude-hooks",
       "hooks": [
         "./hooks/inject-system-prompt.json",
         "./hooks/session-end-hint.json"

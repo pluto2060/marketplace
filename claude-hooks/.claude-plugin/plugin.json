@@ -5,8 +5,8 @@
   "author": "jaytoone",
   "license": "MIT",
   "keywords": ["hooks", "session-memory", "workflow", "context", "git-smart"],
-  "homepage": "https://github.com/jaytoone/claude-hooks",
-  "repository": "https://github.com/jaytoone/claude-hooks",
+  "homepage": "https://github.com/pluto2060/claude-hooks",
+  "repository": "https://github.com/pluto2060/claude-hooks",
   "hooks": [
     {
       "name": "inject-system-prompt",

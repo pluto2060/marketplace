@@ -11,7 +11,7 @@ A lightweight hook system that makes Claude Code follow your rules automatically
 Or install from source:
 
 ```bash
-git clone https://github.com/jaytoone/claude-hooks
+git clone https://github.com/pluto2060/claude-hooks
 cd claude-hooks
 bash install.sh
 ```
